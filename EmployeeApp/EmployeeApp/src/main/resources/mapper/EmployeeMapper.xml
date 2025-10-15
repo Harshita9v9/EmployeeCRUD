@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+ 
+<!-- resources/mapper/EmployeeMapper.xml -->
+<mapper namespace="com.employee.EmployeeApp.mapper.EmployeeMapper">
+    <insert id="insertEmployee">
+        INSERT INTO employee (name, department, salary)
+        VALUES (#{name}, #{department}, #{salary})
+    </insert>
+
+    <update id="updateEmployee">
+        UPDATE employee SET name=#{name}, department=#{department}, salary=#{salary}
+        WHERE id=#{id}
+    </update>
+
+    <delete id="deleteEmployee">
+        DELETE FROM employee WHERE id=#{id}
+    </delete>
+</mapper>
